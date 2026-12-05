@@ -1,0 +1,10 @@
+{
+  "naive_bayes": {
+    "before": 0.964,
+    "after": 0.17857142857142858
+  },
+  "logistic_regression": {
+    "before": 0.75,
+    "after": 0.03571428571428571
+  }
+}

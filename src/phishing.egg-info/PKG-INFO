@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: phishing
+Version: 2.0.0
+Summary: Génération et détection d'e-mails de phishing (NLP classique + LLM adversarial)
+Requires-Python: >=3.10
+License-File: LICENSE
+Dynamic: license-file

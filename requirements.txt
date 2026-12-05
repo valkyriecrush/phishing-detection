@@ -1,0 +1,47 @@
+# Requirements curatés, commentés par usage, versions épinglées (==).
+#
+# L'original listait >300 paquets (sortie brute de `pip freeze`, y compris
+# des dépendances transitives et des paquets d'environnements Jupyter/IDE
+# sans rapport avec le projet). Ici, seules les dépendances réellement
+# importées par src/phishing/, app/ et api/ sont listées.
+#
+# Versions épinglées (recommandation "Pinner les versions") = installation
+# reproductible d'une machine à l'autre. Les versions ci-dessous pour
+# scikit-learn, pandas, nltk, regex, joblib, streamlit, python-dotenv,
+# matplotlib, pytest, fastapi, uvicorn, pydantic, httpx ont été VÉRIFIÉES
+# par installation réelle dans l'environnement qui a servi à tester ce
+# projet. Les versions pour wordcloud et textblob sont
+# des versions récentes connues au moment de l'écriture, NON vérifiées
+# ici faute d'accès réseau à PyPI pour ces paquets précis dans ce
+# sandbox : lancez `pip install <paquet> && pip freeze | grep <paquet>`
+# et ajustez si une version plus récente existe.
+
+# --- Cœur ML / NLP (versions vérifiées) ---------------------------------
+pandas==3.0.6
+scikit-learn==1.9.1
+nltk==3.10.4
+regex==2026.11.7
+joblib==1.6.0
+
+# --- Application (versions vérifiées) -----------------------------------
+streamlit==1.67.0
+python-dotenv==1.2.4
+
+# --- API (versions vérifiées) --------------------------------------------
+fastapi==0.162.2
+uvicorn[standard]==0.54.0
+pydantic==2.14.3
+
+# --- Visualisation notebooks (non vérifiées ici — voir note ci-dessus) ---
+matplotlib==3.11.2
+wordcloud==1.9.3
+textblob==0.18.0.post0
+
+# --- Génération locale via Phi-2 GGUF (CPU) -----------------------------
+# Modèle fusionné au format .gguf (téléchargé depuis Kaggle/HuggingFace).
+# Optimisé pour tourner sur CPU, sans nécessiter de GPU CUDA.
+llama-cpp-python==0.3.38
+
+# --- Tests (versions vérifiées) ------------------------------------------
+pytest==9.2.0
+httpx==0.28.1

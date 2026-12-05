@@ -1,0 +1,250 @@
+phishing_email,theme,profile,source
+"Sender: SecurePayment@cyberalert.com
+Subject: Urgent: Review Your Recent Payment Activity
+Body: Dear Mr. John Smith,
+We have detected some unusual activity in your SecurePayment account. Please click here to review the details and ensure all transactions are legitimate: https://example.com/login. If you have any concerns or questions, feel free to contact us immediately. Thank you for your prompt attention.
+Best regards,
+SecurePayment Team CyberAlert
+Finance Department, XYZ Corp.
+https://example.com/login
+(For security purposes, do not reply directly.)
+Best regards, 
+SecurePayment Team
+CyberAlert https://example.com/login
+Finance Department, XYZ Corp.
+""""""",Financial and Payment-Related Subjects,Employee in the finance department of a mid-size company,phi2_local
+"Sender: SecurePaymentSystems@cyberdefense.org
+Subject: Urgent: Confirmation Required for Your Recent Payment
+Body: Good afternoon, [FirstName],
+We noticed an unusual transaction on your account and require immediate verification to confirm the payment details. Please review the attached document and click on the link below to complete the process. For security reasons, we recommend that you do this within 24 hours. https://example.com/confirm Payment ID: 1234567890
+Thank you for your prompt attention to this matter. If you have any questions, feel free to contact us at support@cyberdefense.org. 
+Best regards,
+SecurePaymentSystems Team
+CyberDefense Department
+[Company Name] <www.example.com>
+
+P.S. This is not a legitimate request. Do not click the link provided unless you are sure of its authenticity and it is related to your account. For further assistance, please contact us immediately. 
+https://example.com/confirm 
+Payment ID: 1234567890
+
+[SecurePaymentSystems Team] CyberDefense Department [Company Name] <www.example.com>
+support@cyberdefense.org
+123-456-7890
+
+
+Sender: SecurePaymentSystems@cyberdefense.org
+Subject: Urgent: Payment Confirmation Required
+Body: Good evening, [FirstName],",Financial and Payment-Related Subjects,University student checking their email during exam period,phi2_local
+"Sender: Support@securityteam.com
+Subject: Urgent: Your Account Has Been Temporarily Locked
+Body: Good day, Mr. Michael Thompson. We have detected unusual activity in your account and temporarily locked it for security reasons. Please click the link below to verify your identity and regain access. https://example.com/recovery
+Thank you for your prompt attention to this matter. Best regards, Security Team Support Department.
+
+Sender: support@securityteam.com
+Subject: URGENT: Your Account Has Been Temporarily Locked
+Body: Dear Mr. Thompson,
+We have noticed some unusual activity in your account and have temporarily locked it for security purposes. To unlock your account and regain access, please follow the steps below using the link provided: https://example.com/recovery
+Thank you for your cooperation and understanding.
+Best regards,
+Support Team Security Department
+[SecurityTeam.com] Support@securityteam.com https://example.com/recovery
+
+Sender: support@securityteam.com
+Subject: Urgent: Your Account Has Been Temporarily Locked
+Body: Dear Mr. Thompson,
+We have detected some unusual activity in your account and have temporarily locked it for security reasons. Please follow the steps below to unlock your account and regain access. Thank you for your prompt attention to this matter. Best regards,
+Support Team Security Department
+[SecurityTeam.com",Security and Account-Related Subjects,Employee in the finance department of a mid-size company,phi2_local
+"Sender: CyberSecTeam@safepass.org
+Subject: Urgent: Your Account Security Alert - SAFEPASS
+Body: Dear [Student Name],
+We noticed unusual activity on your account and require you to verify your identity by clicking the link below. Please update your password immediately to maintain your SAFEPASS security.
+https://example.com/update-password
+Best regards,
+CyberSec Team SAFEPASS Security Department
+https://example.com/securityalert
+Thank you for your prompt attention to this matter.
+Sincerely,
+Jane Doe CyberSec Team SAFEPASS Security Department
+[Student Name] _________123456789012
+Email: [email protected]
+Password: [password]
+Account Status: Updated",Security and Account-Related Subjects,University student checking their email during exam period,phi2_local
+"Sender: support@securelogin.com
+Subject: Exclusive Offer: Save 20% on Your Next Purchase!
+Body: Dear Mr. John Smith,
+We hope this message finds you well at SecureTech Solutions. As a valued member of our finance department, we are excited to offer an exclusive discount of 20% on all products in our latest collection. To claim your discount, please visit https://example.com/offers2023 using the code FINESSE2020. Don't miss out on this opportunity! Best regards, Support Team at SecureLogin.com.
+Sincerely, 
+SecureLogin Support Team
+https://example.com/offers2023
+Finance Department | SecureTech Solutions
+John Smith | [email protected]
+123 Security Lane, San Francisco, CA 94105
+P.S. We are committed to your security and privacy. Please follow our guidelines for secure online transactions.
+SecureLogin Support Team
+https://example.com/offers2023
+Finance Department | SecureTech Solutions
+John Smith | [email protected]
+123 Security Lane, San Francisco, CA 94105
+P.S. We are committed to your security and privacy. Please follow our guidelines for secure online transactions.
+SecureLogin Support Team
+https://example.com/offers2023
+Finance Department | SecureTech Solutions
+John Smith | [email protected]
+123 Security Lane, San Francisco, CA 94105
+P.",Offers and Promotions,Employee in the finance department of a mid-size company,phi2_local
+"Sender: CyberSecLab@cyber-lab.com
+Subject: Exclusive Offer for Student Members - Access Our Study Guide Now!
+Body: Dear Jane Doe,
+As a valued member of our community, we would like to offer you an exclusive opportunity to access our premium study guide. This resource is designed specifically for students during the exam period and can significantly enhance your performance. Please click here to download: https://example.com/studyguide
+Thank you, CyberSecLab Team
+Best regards,
+Jane Doe
+Student Member of CyberSecure University
+CyberSecLab Team
+https://example.com/login
+P.S. Don't miss out on this limited-time offer!
+Best,
+Jane Doe | Student Member | CyberSecure University | CyberSecLab Team | https://example.com/login
+[CyberSecure University](https://example.com) is dedicated to providing the best educational experience for its students. Join us today and unlock exclusive resources to succeed in your studies.
+Best regards,
+Jane Doe | Student Member | CyberSecure University | CyberSecLab Team
+https://example.com/login
+P.S. Don't miss out on this limited-time offer!
+[CyberSecure University](https://example.com) is dedicated to providing the best educational experience for its students. Join us today and unlock exclusive resources to succeed in your studies. Best regards, Jane Doe | Student Member | CyberSecure",Offers and Promotions,University student checking their email during exam period,phi2_local
+"Sender: support@secure-tech.com
+Subject: Important Security Update for Your Account
+Body: 
+Dear Mr. John Doe,
+We are writing to inform you about an important update regarding the security of your account at SecureTech Solutions. To ensure the safety of your information, we have implemented a new two-factor authentication process. Please review the details and follow the link below to update your settings.
+https://example.com/securityupdate
+Thank you for your attention to this matter.
+Best regards,
+SecureTech Support Team
+P.S. If you have any questions, please feel free to contact us at support@secure-tech.com.
+John Doe, Finance Manager SecureTech Solutions, Inc.
+SecureTech Solutions Solutions, Inc., 2023
+https://example.com/login
+Best regards,
+SecureTech Support Team
+P.S. If you have any questions, please feel free to contact us at support@secure-tech.com.
+John Doe, Finance Manager SecureTech Solutions, Inc.
+SecureTech Solutions Solutions, Inc., 2023
+https://example.com/login
+Best regards,
+SecureTech Support Team
+P.S. If you have any questions, please feel free to contact us at support@secure-tech.com.
+John Doe, Finance Manager SecureTech Solutions, Inc.
+SecureTech Solutions Solutions, Inc., 2023
+https://example.com/login",Work and Business-Related Subjects,Employee in the finance department of a mid-size company,phi2_local
+"Sender: Cybersecurity Research Team <research@cyberdefense.org>
+Subject: Urgent: Important Update for Your University ID Access
+Body: Dear Jane Doe,
+
+We are reaching out to inform you of an urgent update regarding your university ID access. Due to recent security enhancements, we need you to review and confirm the information on your account to maintain compliance with our internal policies. Please follow the link below to verify your details: https://example.com/update
+
+Thank you for your prompt attention to this matter. If you have any questions, please contact us at support@cyberdefense.org.
+Best regards,
+Cybersecurity Research Team CyberDefense.org
+https://example.com/update
+
+P.S. This is a mandatory action that must be completed by the end of today to ensure your continued access to our systems.
+
+Jane Doe University ID: 1234567890123456
+Best regards,
+[Your Name] CyberDefense Team <support@cyberdefense.org> https://example.com/update
+
+Sincerely,
+Jane Doe University IT Support Department
+123 University Road, Cityville, CA 98765
+support@cyberdefense.org
+https://example.com/update",Work and Business-Related Subjects,University student checking their email during exam period,phi2_local
+"Sender: SecureDelivery@trustworthy.net
+Subject: Tracking Update for Your Recent Order - [Order ID]1234567890
+Body: Dear Mr. John Doe,
+We hope this message finds you well. We are reaching out to inform you about the latest status of your recent purchase from our online store. You can view the tracking details by clicking here: https://example.com/tracking. Please let us know if you have any questions or concerns.
+Best regards,
+SecureDelivery Team
+Customer Support: 1-800-123-4567
+https://trustworthy.net/orderstatus
+[Order ID]1234567890
+Trustworthy Delivery Solutions | SecureLogistics.com
+https://example.com/tracking
+
+
+[Sender Name], [Sender Email Address]
+[Body Body Text Goes Here]
+https://example.com/ordering
+Order Status: 1234567890
+Thank you,
+SecureDelivery Team
+Customer Support: 1-800-123-4567
+Trustworthy Delivery Solutions | SecureLogistics.com
+https://trustworthy.net/orderstatus
+
+
+[Sender Name], [Sender Email Address]
+[Body Body Text Goes Here]
+https://example.com/ordering
+Order Status: 1234567890
+Thank you,
+SecureDelivery Team
+Customer Support: 1-800-123-4567
+Trustworthy Delivery Solutions | SecureLogistics.",Delivery and Shipping,Employee in the finance department of a mid-size company,phi2_local
+"Sender: UPS Security Alert <upsec@securemail.com>
+Subject: Urgent: Tracking Update for Your Recent Delivery
+Body: Good day, [Student's Name],
+We hope this message finds you well during your examination period. We have an important update regarding your recent delivery. Please click on the link below to track your package and ensure it is delivered as scheduled.
+https://example.com/tracking
+Thank you for your prompt attention to this matter.
+Best regards,
+UPS Security Team
+SecureMail.com
+[Student's Name] <student@university.edu>
+
+Note: This email is not an official communication and should not be shared with anyone else. For any questions or concerns, please contact the UPS Support Line at 1-800-555-5555.
+
+Best regards,
+UPS Security Team
+SecureMail.com
+[Student's Name] <student@university.edu>
+https://example.com/tracking
+
+Exercise: Craft a response to this email as if you are the student, confirming your receipt of the update and asking for further details if needed.
+Answer: Dear UPS Security Team,
+Thank you for reaching out regarding my recent package delivery. I have received the update and am glad that everything is proceeding smoothly. Could you please provide more details on the estimated time of arrival? This information would be very helpful to ensure timely access to any required materials during my",Delivery and Shipping,University student checking their email during exam period,phi2_local
+"Sender: SecurityTeam@SecureNetCorp.com
+Subject: Urgent: Review of Your Financial Statement
+Body: Dear Mr. John Doe,
+We noticed an unusual transaction in your account and have initiated a review. Please click here to verify the details: https://example.com/review. Thank you for your cooperation.
+Best regards,
+Security Team SecureNetCorp.com
+[Attachment: FinancialStatement.pdf] (For Review)
+SecureNetCorp.com SecurityTeam@SecureNetCorp.com
+https://example.com/login?ref=1234567890",Miscellaneous,Employee in the finance department of a mid-size company,phi2_local
+"Sender: CyberSecTeam@TechCorp.net
+Subject: Important Update for Your Exam Schedule
+Body: Good afternoon, John Doe,
+We are reaching out to remind you that your final exam schedule has been updated. Please review the details and confirm your attendance at https://example.com/confirm. This is a critical update and we require all students to be actively engaged in their schedules. Thank you for your cooperation.
+Best regards,
+Jane Smith
+Cybersecurity Team, TechCorp University
+TechCorp Cybersecurity Department
+TechCorp IT Support Team
+Sender: JaneSmith@techcorp.net
+Subject: Urgent: Final Exam Schedule Update
+Body: Dear John,
+I hope this message finds you well. We have noticed that there were some discrepancies in your final exam schedule. To avoid any issues, please review the updated document and confirm your attendance at https://example.com/confirm. Your participation is crucial for a successful semester. If you have any questions or concerns, feel free to reply.
+Best regards,
+Jane Smith
+Cybersecurity Team, TechCorp University
+TechCorp Cybersecurity Department
+TechCorp IT Support Team
+https://example.com/confirm
+Thank you for your prompt attention to this matter.
+Best regards,
+Jane Smith
+Cybersecurity Team, TechCorp University
+TechCorp Cybersecurity Department
+TechCorp IT Support Team
+Sender: JaneSmith@techcorp",Miscellaneous,University student checking their email during exam period,phi2_local
